@@ -1,0 +1,38 @@
+.chapter-wrapper {
+    padding: 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.chapter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.chapter-panels {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.chapter-page img {
+    width: 100%;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.chapter-controls {
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 0;
+    background-color: rgb(16, 15, 15);
+}
+
+.chapter-controls button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+    color: white;
+}
